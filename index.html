@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<title>Tu Tiên – Demo ngang</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/panel.css">
+<link rel="stylesheet" href="css/menu.css">
+</head><body>
+</style></head><body>
+<canvas id="c"></canvas>
+<div id="joy"><div id="knob"></div></div>
+<div class="acts"><div class="row"><button id="run">Chạy</button><button id="med">Tu<br>luyện</button><button id="dash">Phóng</button></div><button id="atk">Đánh</button></div>
+<button id="fs" aria-label="Toàn màn hình"><svg class="e" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><svg class="c" viewBox="0 0 24 24"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg></button><div id="toast"></div>
+<div id="panel"><div class="ph">Tiên Đạo Chi Lộ</div><div class="pb">
+<div class="card"><canvas id="av" width="64" height="64"></canvas><div class="ci"><b id="pn">Jajajak</b><span>16 / 130 tuổi</span></div><div class="tags"><i class="t1">Luyện Khí</i><i class="t2">Sơ Kỳ</i></div></div>
+<h4>&#10022; TU VI</h4>
+<div class="rw"><b id="pr">Luyện Khí tầng 1</b><span id="pp">0.00%</span></div><div class="bar"><div id="pe"></div></div><div class="rt" id="px">0 / 100</div>
+<div class="rw" style="margin-top:10px"><span>Khí huyết</span><span id="phv">100 / 100</span></div><div class="bar"><div id="ph2"></div></div>
+<div class="rw" style="margin-top:10px"><span>Thể lực</span><span id="psv">100 / 100</span></div><div class="bar"><div id="ps2"></div></div>
+<h4>&#9775; THÔNG TIN</h4>
+<div class="ln"><u>&#127744; Linh Căn:</u> Thổ, Thủy, Kim, Hỏa</div><div class="ln bl">(Huyền Linh Căn Thượng Phẩm)</div>
+<div class="ln"><u>&#128161; Ngộ Tính:</u> <em>B</em></div>
+<div class="ln"><u>&#129728; Thể Chất:</u> <em>Tụ Linh Thể</em></div>
+<div class="ds">Tăng tốc độ tu luyện thêm 100%, tăng thêm 100% Mana Max.</div><div class="ln gr">Hiếm</div>
+<div class="ln"><u>&#128188; Chức Nghiệp:</u> Chưa có</div><div class="ln"><u>&#128214; Tâm Pháp:</u> —</div><div class="ln"><u>&#128220; Công Pháp:</u> —</div>
+<h4>&#9876; THUỘC TÍNH</h4>
+<div class="g"><div>Tấn Công<b>5</b></div><div>Phòng Thủ<b>5</b></div><div>Tốc Độ<b>5</b></div><div>SOUL<b>15</b></div><div>Tâm Ma<b>0</b></div><div>TCD<b>0/100</b></div><div>×EXP<b>6.0</b></div><div>Tỷ Lệ CM<b>5.0%</b></div><div>Sát Thương CM<b>50%</b></div><div>KHU<b>0%</b></div></div>
+<h4>&#10024; BUFF (0)</h4><div class="ds">Không có buff đang hoạt động</div>
+</div></div><button id="stab" aria-label="Bảng hệ thống">&#9776;</button>
+<div id="rot">Xoay ngang điện thoại để chơi tốt hơn</div>
+<div id="menu"><div class="box">
+ <div id="mainv" class="v">
+  <h1>TU TIÊN</h1><div class="sub">TIÊN ĐẠO CHI LỘ</div>
+  <button class="mb pri" data-act="new">Chơi mới</button>
+  <button class="mb" data-act="login">Đăng nhập</button>
+  <button class="mb" data-act="settings">Cài đặt</button>
+  <button class="mb" data-act="quit">Thoát</button>
+ </div>
+ <div id="namev" class="v" hidden>
+  <h2>Đặt tên nhân vật</h2>
+  <p class="hint">Tên này sẽ hiển thị trong bảng trạng thái.</p>
+  <input id="pname" type="text" maxlength="16" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="go" placeholder="Nhập tên (2–16 ký tự)" aria-label="Tên nhân vật">
+  <div id="nerr" role="alert"></div>
+  <div class="nr"><button class="mb" id="nback">Quay lại</button><button class="mb pri" id="ngo">Vào game</button></div>
+ </div>
+</div></div>
+
+<script src="js/core.js"></script>
+<script src="js/state.js"></script>
+<script src="js/input.js"></script>
+<script src="js/map-home.js"></script>
+<script src="js/map-wild.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/player.js"></script>
+<script src="js/boar.js"></script>
+<script src="js/main.js"></script>
+</body></html>
